@@ -1,120 +1,6 @@
-<!--
-123
-
-Instead of tediously search for workarounds for each type of attribute and event when using the following syntax:
-elem = document.createElement("div");
-elem.id = 'myID';
-elem.innerHTML = ' my Text '
-document.body.insertBefore(elem,document.body.childNodes[0]);
-      
-Is there a way where I can just declare the entire HTML element as a string? like:
-elem = document.createElement("<div id='myID'> my Text </div>");
-document.body.insertBefore(elem,document.body.childNodes[0]);
-
-----
-
-document.getElementById('content1').style["data-original-title"] = 'Online';
-
-----
-
-document.body.onload = addElement;
-
-function addElement() {
-// create a new div element
-const newDiv = document.createElement("div");
-
-// and give it some content
-const newContent = document.createTextNode("Hi there and greetings!");
-
-// add the text node to the newly created div
-newDiv.appendChild(newContent);
-
-// add the newly created element and its content into the DOM
-const currentDiv = document.getElementById("div1");
-document.body.insertBefore(newDiv, currentDiv);
-}
-
--->
-
-<!--
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-664de003-7fff-8e8e-5731-0fe12091cc68"><img width="115px;" height="179px;" src="https://lh7-rt.googleusercontent.com/slidesz/AGV_vUcbJnklHFD7h2jKmmi9rSDpuDMcsNvO68vMdXQEYQJIFyrf5xZQmaQXZUQBq6ZbDyM8CZj2eMePiAIMn1xKfLOH33C9Xbl2mWlVltovMUzWrog47c2g1KG79Oh5qqznmcpfVfyT3w=s2048?key=9h9PSVVv713EBEQn1paBqtiP" title="images__87_-removebg-preview.png" /></b>
--->
-<!--developer.mozilla.org
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<title>getElementsByTagName example</title>
-<script>
-function getAllParaElems() {
-const allParas = document.getElementsByTagName("p");
-const num = allParas.length;
-alert(`There are ${num} paragraph in this document`);
-}
-
-function div1ParaElems() {
-const div1 = document.getElementById("div1");
-const div1Paras = div1.getElementsByTagName("p");
-const num = div1Paras.length;
-alert(`There are ${num} paragraph in #div1`);
-}
-
-function div2ParaElems() {
-const div2 = document.getElementById("div2");
-const div2Paras = div2.getElementsByTagName("p");
-const num = div2Paras.length;
-alert(`There are ${num} paragraph in #div2`);
-}
-</script>
-</head>
-<body style="border: solid green 3px">
-<p>Some outer text</p>
-<p>Some outer text</p>
-
-<div id="div1" style="border: solid blue 3px">
-<p>Some div1 text</p>
-<p>Some div1 text</p>
-<p>Some div1 text</p>
-
-<div id="div2" style="border: solid red 3px">
-<p>Some div2 text</p>
-<p>Some div2 text</p>
-</div>
-</div>
-
-<p>Some outer text</p>
-<p>Some outer text</p>
-
-<button onclick="getAllParaElems();">
-Show all p elements in document
-</button>
-<br />
-
-<button onclick="div1ParaElems();">
-Show all p elements in div1 element
-</button>
-<br />
-
-<button onclick="div2ParaElems();">
-Show all p elements in div2 element
-</button>
-</body>
-</html>
-
--->
-
-
-<!--
-const searchString = window.location.search;
-const params = new URLSearchParams(searchString);
-const name = params.get('name');
-console.log(name);
--->
-
-<!--JS DISABLED-->
 <!DOCTYPE html>
-<html type="text/html">
-  <head type="text/html">
+<html>
+  <head>
     <title id="title">Flappy's Pub Hub</title>
     <style type="text/css" rel="stylesheet" href="style.css"></style>
     <link type="text/css" rel="stylesheet" src="style.css" href="style.css">
@@ -122,8 +8,8 @@ console.log(name);
     <link rel="apple-touch-icon" href="file.ico">
     <!--<script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>-->
   </head>
-  <body type="text/html">
-    <nav id="navigation-bar" >
+  <body>
+    <nav id="nav-bar">
       <div id="main-menu-bar" class="bar">
         <div class="logo"><a class="logo" href="https://studio.code.org/projects/weblab/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc">Flappy's Pub Hub</a></div>
         <ul class="right-align">
