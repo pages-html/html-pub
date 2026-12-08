@@ -1,2 +1,2 @@
 # html-pub
-Pub html
+Publish anything here.
