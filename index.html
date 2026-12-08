@@ -1,5 +1,205 @@
+<!--
+123
+
+Instead of tediously search for workarounds for each type of attribute and event when using the following syntax:
+elem = document.createElement("div");
+elem.id = 'myID';
+elem.innerHTML = ' my Text '
+document.body.insertBefore(elem,document.body.childNodes[0]);
+      
+Is there a way where I can just declare the entire HTML element as a string? like:
+elem = document.createElement("<div id='myID'> my Text </div>");
+document.body.insertBefore(elem,document.body.childNodes[0]);
+
+----
+
+document.getElementById('content1').style["data-original-title"] = 'Online';
+
+----
+
+document.body.onload = addElement;
+
+function addElement() {
+// create a new div element
+const newDiv = document.createElement("div");
+
+// and give it some content
+const newContent = document.createTextNode("Hi there and greetings!");
+
+// add the text node to the newly created div
+newDiv.appendChild(newContent);
+
+// add the newly created element and its content into the DOM
+const currentDiv = document.getElementById("div1");
+document.body.insertBefore(newDiv, currentDiv);
+}
+
+-->
+
+<!--
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-664de003-7fff-8e8e-5731-0fe12091cc68"><img width="115px;" height="179px;" src="https://lh7-rt.googleusercontent.com/slidesz/AGV_vUcbJnklHFD7h2jKmmi9rSDpuDMcsNvO68vMdXQEYQJIFyrf5xZQmaQXZUQBq6ZbDyM8CZj2eMePiAIMn1xKfLOH33C9Xbl2mWlVltovMUzWrog47c2g1KG79Oh5qqznmcpfVfyT3w=s2048?key=9h9PSVVv713EBEQn1paBqtiP" title="images__87_-removebg-preview.png" /></b>
+-->
+<!--developer.mozilla.org
 <!doctype html>
-<html>
-  <head></head>
-  <body>test site</body>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>getElementsByTagName example</title>
+<script>
+function getAllParaElems() {
+const allParas = document.getElementsByTagName("p");
+const num = allParas.length;
+alert(`There are ${num} paragraph in this document`);
+}
+
+function div1ParaElems() {
+const div1 = document.getElementById("div1");
+const div1Paras = div1.getElementsByTagName("p");
+const num = div1Paras.length;
+alert(`There are ${num} paragraph in #div1`);
+}
+
+function div2ParaElems() {
+const div2 = document.getElementById("div2");
+const div2Paras = div2.getElementsByTagName("p");
+const num = div2Paras.length;
+alert(`There are ${num} paragraph in #div2`);
+}
+</script>
+</head>
+<body style="border: solid green 3px">
+<p>Some outer text</p>
+<p>Some outer text</p>
+
+<div id="div1" style="border: solid blue 3px">
+<p>Some div1 text</p>
+<p>Some div1 text</p>
+<p>Some div1 text</p>
+
+<div id="div2" style="border: solid red 3px">
+<p>Some div2 text</p>
+<p>Some div2 text</p>
+</div>
+</div>
+
+<p>Some outer text</p>
+<p>Some outer text</p>
+
+<button onclick="getAllParaElems();">
+Show all p elements in document
+</button>
+<br />
+
+<button onclick="div1ParaElems();">
+Show all p elements in div1 element
+</button>
+<br />
+
+<button onclick="div2ParaElems();">
+Show all p elements in div2 element
+</button>
+</body>
 </html>
+
+-->
+
+
+<!--
+const searchString = window.location.search;
+const params = new URLSearchParams(searchString);
+const name = params.get('name');
+console.log(name);
+-->
+
+<!--JS DISABLED-->
+<!DOCTYPE html>
+<html type="text/html">
+  <head type="text/html">
+    <title id="title">Flappy's Pub Hub</title>
+    <style type="text/css" rel="stylesheet" href="style.css"></style>
+    <link type="text/css" rel="stylesheet" src="style.css" href="style.css">
+    <link rel="shortcut icon" href="file.ico">
+    <link rel="apple-touch-icon" href="file.ico">
+    <!--<script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>-->
+  </head>
+  <body type="text/html">
+    <nav id="navigation-bar" >
+      <div id="main-menu-bar" class="bar">
+        <div class="logo"><a class="logo" href="https://studio.code.org/projects/weblab/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc">Flappy's Pub Hub</a></div>
+        <ul class="right-align">
+          <li class="nav-option"><a href="https://studio.code.org/projects/weblab/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc/index.html" style="color: rgb(0, 0, 0)" title="home">Home</a></li>
+          <li class="nav-option"><a href="https://studio.code.org/v3/files/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc/style.css" style="color: rgb(0, 0, 0)">Download Style</a></li>
+          <li class="nav-option"><a href="https://studio.code.org/v3/files/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc/index.html" style="color: rgb(0, 0, 0)">Download HTML</a></li>
+          <a href="https://studio.code.org/projects/weblab/IizNBYaUB0IUFxzD4_bYq3fzcUIpuYuG5uVtkj0eJQc" target="_blank">
+            <button role="button" title="Open in New Tab" class="right-align button-regular">
+              <h1 class="button-text" style="font-size: 16px; text-decoration: underline solid 2px black;">Open in New Tab
+                <img class="button-regular-img" src="external-link.png" alt="external-link-icon" style="width: 20px;">
+              </h1>
+            </button>
+          </a>
+        </ul>
+      </div>
+    </nav>
+    <div class="main-content">
+      <h1 class="title" title="Title" href="" data-text="Title" >
+        <span>&nbsp;Hello World&nbsp;</span>
+        <!--<span aria-hidden="true" class="title-hover">&nbsp;Hello World&nbsp;</span>-->
+      </h1>
+      <hr style="height: 0px;">
+      <div id="items-container" class="container">
+        <a href="https://studio.code.org/projects/applab/g1N4El7bkYwjz2TISbHCgu_6ra3o6TfH3nSbTYGaZwU">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/g1N4El7bkYwjz2TISbHCgu_6ra3o6TfH3nSbTYGaZwU/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Flappy's Portal App</h1>
+            <h1 class="button-item-text-description">Make an account and keep it your way.</h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/3AH7qb0bvULrPVmBnmJ7eQRDS5D3pXGd5v2QdBwwNLg">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/3AH7qb0bvULrPVmBnmJ7eQRDS5D3pXGd5v2QdBwwNLg/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Jump! 2024 Updated</h1>
+            <h1 class="button-item-text-description">Jump! </h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/FtMYTwGOa0jlxWWapkwKrSnvYXfEYW-3sRqeL_K20mE">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/FtMYTwGOa0jlxWWapkwKrSnvYXfEYW-3sRqeL_K20mE/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Super Bunny Bros. Updated</h1>
+            <h1 class="button-item-text-description">Save the bunny from the enimies in this mashup with Super Mario Bros. and bunnies!</h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/9dh-0wEGI-paV9Xt8oM3lcTtwsbGGGTjUvF7wr3qxhs">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/9dh-0wEGI-paV9Xt8oM3lcTtwsbGGGTjUvF7wr3qxhs/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Flappy's Tank Wars 2025</h1>
+            <h1 class="button-item-text-description">Tank help! Such war. Much ammo. Lots battle.</h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/7m9rNJ9QhJeuyvvIiM5J6qjxLmfdZ4MaI6VTaJITn6U">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/7m9rNJ9QhJeuyvvIiM5J6qjxLmfdZ4MaI6VTaJITn6U/.metadata/thumbnail.png">
+            <h1 class="button-item-text">For Our King: Forged in Iron</h1>
+            <h1 class="button-item-text-description">Battle 'til the end of war to protect our king from intruders. Play in this 2-player game to see who is proven "best battler" on this land.</h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/q9QXLpV9b45f14j5sS_5fXsEuOgZitw_Hq7OFOFyleY">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/q9QXLpV9b45f14j5sS_5fXsEuOgZitw_Hq7OFOFyleY/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Sonic Engine</h1>
+            <h1 class="button-item-text-description">This is basicially a preview of sonic's reality that other users can use.</h1>
+          </button>
+        </a>
+        <a href="https://studio.code.org/projects/gamelab/SY5jJ3JJk8DXIuxau4UneIjX-aJu5y-rdruruCAZm18">
+          <button class="button-item">
+            <img class="button-item-img" src="https://studio.code.org/v3/files/SY5jJ3JJk8DXIuxau4UneIjX-aJu5y-rdruruCAZm18/.metadata/thumbnail.png">
+            <h1 class="button-item-text">Flat Sky Minecraft UPDATED</h1>
+            <h1 class="button-item-text-description">Play Minecraft using this newly improved version.</h1>
+          </button>
+        </a>
+      </div>
+      <!--<input type="file" accept="">
+<textarea></textarea>-->
+    </div>
+  </body>
+</html>
+
